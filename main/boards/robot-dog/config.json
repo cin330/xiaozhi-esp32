@@ -1,0 +1,20 @@
+{
+    "type": "robot-dog",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "robot-dog-sh1106",
+            "sdkconfig_append": [
+                "CONFIG_OLED_SH1106_128X64=y",
+                "CONFIG_USE_SERVER_AEC=y"
+            ]
+        },
+        {
+            "name": "robot-dog-ssd1306",
+            "sdkconfig_append": [
+                "CONFIG_OLED_SSD1306_128X64=y",
+                "CONFIG_USE_SERVER_AEC=y"
+            ]
+        }
+    ]
+}
